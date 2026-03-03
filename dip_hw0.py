@@ -1,7 +1,5 @@
 """dip_hw0.py: Starter file to run homework 0"""
-__author__ = "Pranav Mantini"
-
-__version__ = "1.0.1"
+__author__ = "shaiza khan"
 
 from dip import *
 from image_ops import operations
